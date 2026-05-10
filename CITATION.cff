@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use, adapt, or write about this project, please cite it as below."
+title: "Work Progressor: A local-first, AI-assisted system for turning scattered ideas and materials into finished works"
+authors:
+  - name: "Marco Zhou / 周俊东"
+date-released: 2026-05-11
+version: "0.1.0-alpha"
+license: MIT
+repository-code: "https://github.com/marcozhou26/work-progressor"
+abstract: "Work Progressor / 作品推进器 Alpha is a local-first, AI-assisted system for turning scattered ideas, notes, and materials into finished knowledge works. It provides werk.md soul files, Cut workflows, readiness checks, templates, demo vaults, and AI-readable instructions."
+keywords:
+  - knowledge work
+  - local-first
+  - AI-assisted workflow
+  - Markdown
+  - work progress
+  - 作品推进器
